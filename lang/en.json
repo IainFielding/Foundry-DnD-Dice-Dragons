@@ -1,10 +1,10 @@
 {
   "SOGROM_DND_DICE.Headings.sogrom-dnd-dice-dragons": "D&D: Dragons",
-  "SOGROM_DND_DICE.Settings.Animate.Name": "Animated dice",
-  "SOGROM_DND_DICE.Settings.Animate.Hint": "These dice move while they're on the table. Turn this off if dice slow your computer down. It only changes what you see.",
   "SOGROM_DND_DICE.Mark.Name": "Highest side",
   "SOGROM_DND_DICE.Mark.number": "The number (20 on a d20)",
   "SOGROM_DND_DICE.Mark.dnd": "D&D dragon ampersand",
+  "SOGROM_DND_DICE.Animate.Name": "Animated dice",
+  "SOGROM_DND_DICE.React.Name": "React to the highest and lowest numbers",
   "SOGROM_DND_DICE.Set.golddragon": "Gold Dragon",
   "SOGROM_DND_DICE.Set.blackdragon": "Black Dragon",
   "SOGROM_DND_DICE.Set.bluedragon": "Blue Dragon",
