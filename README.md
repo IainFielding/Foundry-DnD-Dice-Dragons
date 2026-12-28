@@ -6,7 +6,98 @@ Roll with the dragons of Dungeons & Dragons in Foundry VTT. There are 15 sets fo
 
 > **For personal use only.** You're welcome to install the module and roll its dice in your own games. Please don't copy, reuse, share or republish any of it. Only Foundry Gaming, which makes Foundry VTT, may distribute it. This isn't an open source project, and contributions aren't accepted. See the [LICENSE](LICENSE).
 
-[Installing](#installing) · [Choosing your dice](#choosing-your-dice) · [Settings](#settings) · [Coins](#coins) · [Hidden rolls](#hidden-rolls) · [The dice](#the-dice) · [Sogrom's other dice](#sogroms-other-dice)
+[The dice](#the-dice) · [Installing](#installing) · [Choosing your dice](#choosing-your-dice) · [Settings](#settings) · [Coins](#coins) · [Hidden rolls](#hidden-rolls) · [Sogrom's other dice](#sogroms-other-dice)
+
+## The dice
+
+Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. These are the d20s, as they look in Foundry. Sets marked 🔆 also glow.
+
+### Chromatic
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/blackdragon.webp" width="190" alt="Black Dragon d20"><br>
+      <b>Black Dragon</b><br>Wet black scales, dripping with acid
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/bluedragon.webp" width="190" alt="Blue Dragon d20"><br>
+      <b>Blue Dragon</b><br>Lightning crawling between the scales
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/greendragon.webp" width="190" alt="Green Dragon d20"><br>
+      <b>Green Dragon</b><br>Poisonous gas, drifting over the scales
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/reddragon.webp" width="190" alt="Red Dragon d20"><br>
+      <b>Red Dragon 🔆</b><br>Fire inside, showing as it breathes
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/whitedragon.webp" width="190" alt="White Dragon d20"><br>
+      <b>White Dragon</b><br>Frost that spreads and draws back
+    </td>
+  </tr>
+</table>
+
+### Metallic
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/brassdragon.webp" width="190" alt="Brass Dragon d20"><br>
+      <b>Brass Dragon</b><br>Desert sand blowing over warm brass
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/bronzedragon.webp" width="190" alt="Bronze Dragon d20"><br>
+      <b>Bronze Dragon</b><br>Sunlight rippling through the sea
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/copperdragon.webp" width="190" alt="Copper Dragon d20"><br>
+      <b>Copper Dragon</b><br>Going green, with a wandering gleam
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/golddragon.webp" width="190" alt="Gold Dragon d20"><br>
+      <b>Gold Dragon</b><br>Scales that shine as it breathes
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/silverdragon.webp" width="190" alt="Silver Dragon d20"><br>
+      <b>Silver Dragon</b><br>Clouds passing in mirrored scales
+    </td>
+  </tr>
+</table>
+
+### Gem
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/amethystdragon.webp" width="190" alt="Amethyst Dragon d20"><br>
+      <b>Amethyst Dragon</b><br>Crystals lit inside, as gravity ripples by
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/crystaldragon.webp" width="190" alt="Crystal Dragon d20"><br>
+      <b>Crystal Dragon</b><br>The northern lights, through clear shards
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/emeralddragon.webp" width="190" alt="Emerald Dragon d20"><br>
+      <b>Emerald Dragon</b><br>Ridged glass scales, lit from within
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/sapphiredragon.webp" width="190" alt="Sapphire Dragon d20"><br>
+      <b>Sapphire Dragon</b><br>Thunder rolling through its scales
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/topazdragon.webp" width="190" alt="Topaz Dragon d20"><br>
+      <b>Topaz Dragon</b><br>Round-cut scales, sparkling in the sun
+    </td>
+  </tr>
+</table>
 
 ## Installing
 
@@ -46,97 +137,6 @@ Flip a coin with `/roll 1dc`. It's gold in every set, with the set's own emblem 
 ## Hidden rolls
 
 Each set has its own ghost dice, with "?" on every side, so a hidden roll doesn't give its result away. They don't move or glow. Turn on **Show Ghost dice for hidden rolls** in Dice So Nice's settings.
-
-## The dice
-
-Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. Sets marked 🔆 also glow.
-
-### Chromatic
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/blackdragon/picture.webp" width="128" alt="Black Dragon d20"><br>
-      <b>Black Dragon</b><br>Wet black scales, dripping with acid
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/bluedragon/picture.webp" width="128" alt="Blue Dragon d20"><br>
-      <b>Blue Dragon</b><br>Lightning crawling between the scales
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/greendragon/picture.webp" width="128" alt="Green Dragon d20"><br>
-      <b>Green Dragon</b><br>Poisonous gas, drifting over the scales
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/reddragon/picture.webp" width="128" alt="Red Dragon d20"><br>
-      <b>Red Dragon 🔆</b><br>Fire inside, showing as it breathes
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/whitedragon/picture.webp" width="128" alt="White Dragon d20"><br>
-      <b>White Dragon</b><br>Frost that spreads and draws back
-    </td>
-  </tr>
-</table>
-
-### Metallic
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/brassdragon/picture.webp" width="128" alt="Brass Dragon d20"><br>
-      <b>Brass Dragon</b><br>Desert sand blowing over warm brass
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/bronzedragon/picture.webp" width="128" alt="Bronze Dragon d20"><br>
-      <b>Bronze Dragon</b><br>Sunlight rippling through the sea
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/copperdragon/picture.webp" width="128" alt="Copper Dragon d20"><br>
-      <b>Copper Dragon</b><br>Going green, with a wandering gleam
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/golddragon/picture.webp" width="128" alt="Gold Dragon d20"><br>
-      <b>Gold Dragon</b><br>Scales that shine as it breathes
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/silverdragon/picture.webp" width="128" alt="Silver Dragon d20"><br>
-      <b>Silver Dragon</b><br>Clouds passing in mirrored scales
-    </td>
-  </tr>
-</table>
-
-### Gem
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/amethystdragon/picture.webp" width="128" alt="Amethyst Dragon d20"><br>
-      <b>Amethyst Dragon</b><br>Crystals lit inside, as gravity ripples by
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/crystaldragon/picture.webp" width="128" alt="Crystal Dragon d20"><br>
-      <b>Crystal Dragon</b><br>The northern lights, through clear shards
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/emeralddragon/picture.webp" width="128" alt="Emerald Dragon d20"><br>
-      <b>Emerald Dragon</b><br>Ridged glass scales, lit from within
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/sapphiredragon/picture.webp" width="128" alt="Sapphire Dragon d20"><br>
-      <b>Sapphire Dragon</b><br>Thunder rolling through its scales
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/topazdragon/picture.webp" width="128" alt="Topaz Dragon d20"><br>
-      <b>Topaz Dragon</b><br>Round-cut scales, sparkling in the sun
-    </td>
-  </tr>
-</table>
 
 ## Sogrom's other dice
 
